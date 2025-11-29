@@ -1,0 +1,14 @@
+# Ignore the two files the user asked to exclude
+بالفجوال الخضر القديم تكليف معاذ جابر روتنج.sln
+مستند نصي جديد.txt
+
+# Common build outputs
+bin/
+obj/
+.vs/
+
+# Rider/IDE settings
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
